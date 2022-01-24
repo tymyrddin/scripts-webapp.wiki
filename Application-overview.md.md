@@ -4,8 +4,6 @@ Create an application overview. This step supports understanding the main functi
 
 ![Overview](https://github.com/tymyrddin/reomais/blob/main/assets/images/overview2.png?raw=true)
 
-![Overview](https://github.com/tymyrddin/reomais/blob/main/assets/images/overview2.png)
-
 * A user logs in
     * A user logs in through the web application with a username and password
     * The web application creates a web request and sends it to Access Decision Engine
