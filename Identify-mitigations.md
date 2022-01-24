@@ -1,4 +1,3 @@
-# Identify mitigations
 
 Expected mitigations for for example "Unauthorised access", are expected to be in the areas of
 
